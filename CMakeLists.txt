@@ -39,6 +39,7 @@ qt_add_qml_module(appsyscheck
         design/component/ActivityChart.qml
         design/component/ActivityCard.qml
         design/component/DriveTab.qml
+        design/component/ActionButton.qml
     RESOURCES
         img/logo.png
         img/main_background.png
@@ -57,6 +58,8 @@ qt_add_qml_module(appsyscheck
         QML_FILES design/pages/MemoryPage.qml
         QML_FILES design/pages/StoragePage.qml
         QML_FILES design/pages/NetworkPage.qml
+        QML_FILES design/pages/PowerPage.qml
+        QML_FILES design/pages/SensorPage.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

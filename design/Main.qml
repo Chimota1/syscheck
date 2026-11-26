@@ -49,6 +49,10 @@ Window {
              return "pages/StoragePage.qml"
          else if (currentPage === "Network")
              return "pages/NetworkPage.qml"
+         else if (currentPage === "Power")
+             return "pages/PowerPage.qml"
+         else if (currentPage === "Sensor")
+             return "pages/SensorPage.qml"
          else return "pages/PageNotFound.qml"
    }
 
